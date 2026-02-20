@@ -244,8 +244,7 @@ body::before {
     <div class="info-box">
       <b>How to listen</b><br>
       Hit play and enjoy the music! You can listen directly from this website or use the following stream URL in your favorite media player:
-       http://ws8k.duckdns.org:8000/ws8k
-       stream <br><br>
+       https://ws8k.duckdns.org/ws8kstream <br><br>
     </div>
     <div class="info-box">
       <b>Quality</b><br>
@@ -261,10 +260,10 @@ body::before {
 
 </div>
 
-<audio id="player" src="http://ws8k.duckdns.org:8000/ws8kstream"></audio>
+<audio id="player" src="https://ws8k.duckdns.org/ws8kstream"></audio>
 
 <script>
-const statusURL = "http://ws8k.duckdns.org:8000/status-json.xsl";
+const statusURL = "https://ws8k.duckdns.org/status-json.xsl";
 
 const player = document.getElementById('player');
 const btn = document.getElementById('play-btn');
@@ -318,3 +317,4 @@ setInterval(loadStatus, 10000);
 
 </body>
 </html>
+
